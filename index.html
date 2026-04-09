@@ -1,135 +1,138 @@
 <!DOCTYPE html>
-<html lang="es">
+<html>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <!-- CSS -->
-  <link rel="stylesheet" href="css/bootstrap.min.css">
-  <link rel="stylesheet" href="css/estilos.css">
-
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"/>
-
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.min.css">
+  <link rel="stylesheet" type="text/css" href="css/estilos.css">
+  <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.css"
+/>
   <title>Portafolio</title>
 </head>
-
 <body>
-
 <header id="imagen" class="parallax">
-  <img class="img-cube" src="img/jpg.JPG">
-  <h1>Edwin Romero Romero</h1>
-  <h2>Estudiante comunicación Social, Creador de contenido</h2>
+      <img class="img-cube" src="img/jpg.jpg">
+      <h1>Edwin Romero Romero</h1>
+      <h2>Estudiante comunicación Social, Creador de contenido</h2>
 </header>
-
 <nav class="navbar navbar-expand-lg navbar-light bg-light">
-  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
     <span class="navbar-toggler-icon"></span>
   </button>
-
   <div class="collapse navbar-collapse" id="navbarNav">
     <ul class="navbar-nav mx-auto">
       <li class="nav-item active">
-        <a class="nav-link" href="index.html">Sobre mi</a>
+        <a class="nav-link" href="index.html">Sobre mi <span class="sr-only"></span></a>
       </li>
       <li class="nav-item active">
-        <a class="nav-link" href="Nosotros.html">Mis trabajos</a>
+        <a class="nav-link" href="Nosotros.html">Mis trabajos <span class="sr-only"></span></a>
       </li>
       <li class="nav-item active">
-        <a class="nav-link" href="contacto.html">Contactame</a>
+        <a class="nav-link" href="contacto.html">Contactame <span class="sr-only"></span></a>
       </li>
     </ul>
   </div>
 </nav>
+      <main>
+            <section class="press">
+                  <h4>sobre mi</h4>
+                  <p>Soy estudiante de Comunicación Social con interés en comprender cómo los mensajes influyen en la percepción de las personas y en la construcción de la realidad. Me enfoco en analizar los procesos comunicativos desde una mirada crítica, entendiendo el papel de los medios, las marcas y las audiencias en la sociedad actual.</p>
+                  <p>Durante mi formación he desarrollado habilidades en redacción, creación de contenido y análisis de información, lo que me permite estructurar mensajes claros, coherentes y estratégicos. Me interesa especialmente la comunicación digital y la forma en que las plataformas transforman la manera en que las personas interactúan, consumen contenido y toman decisiones.</p>
+                  <p>También me destaco por mi capacidad de adaptación y trabajo en equipo, entendiendo que la comunicación es un proceso colaborativo que requiere escuchar, interpretar y responder de manera efectiva. Busco aportar ideas que generen valor y que conecten de manera auténtica con diferentes públicos.</p>
+            </section>
+            <section class="trabajos">
+                  <h4>Aprendizaje</h4>
+                  <h6>textos</h6>
 
-<main>
+      <a href="img/libro1.jpeg" data-fancybox="gallery">
+        <img
+          src="img/libro11.jpeg"
+          width="200"
+          height="150"
+          alt="Sample image #3"
+        />
+      </a>
+       <a href="img/libro2.jpeg" data-fancybox="gallery">
+        <img
+          src="img/libro12.jpeg"
+          width="200"
+          height="150"
+          alt="Sample image #3"
+        />
+      </a>
+       <a href="img/libro3.jpeg" data-fancybox="gallery">
+        <img
+          src="img/libro13.jpeg"
+          width="200"
+          height="150"
+          alt="Sample image #3"
+        />
+      </a>
+      <br>
+      <br>
+       <a href="img/libro4.jpeg" data-fancybox="gallery">
+        <img
+          src="img/libro14.jpeg"
+          width="200"
+          height="150"
+          alt="Sample image #3"
+        />
+      </a>
+       <a href="img/libro5.jpeg" data-fancybox="gallery">
+        <img
+          src="img/libro15.jpeg"
+          width="200"
+          height="150"
+          alt="Sample image #3"
+        />
+      </a>
+       <a href="img/libro6.jpeg" data-fancybox="gallery">
+        <img
+          src="img/libro16.jpeg"
+          width="200"
+          height="150"
+          alt="Sample image #3"
+        />
+      </a>
 
 
-  <section class="press">
-    <h4>Sobre mi</h4>
+            </section>
 
-    <p>Soy estudiante de Comunicación Social con interés en comprender cómo los mensajes influyen en la percepción de las personas y en la construcción de la realidad.</p>
+            <section id="video" class="row">
+                  <video class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl6" controls src="video/video1.mp4"></video>
+                  <video class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl6" controls src="video/video2.mp4"></video>
+                  <video class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl6" controls src="video/video3.mp4"></video>
+                  <video class="col-12 col-sm-12 col-md-12 col-lg-6 col-xl6" controls src="video/video4.mp4"></video>
+            </section>
+      </main>
 
-    <p>Durante mi formación he desarrollado habilidades en redacción, creación de contenido y análisis de información, lo que me permite estructurar mensajes claros, coherentes y estratégicos.</p>
-
-    <p>También me destaco por mi capacidad de adaptación y trabajo en equipo, entendiendo que la comunicación es un proceso colaborativo.</p>
-  </section>
-
-  <!-- TRABAJOS -->
-  <section class="trabajos">
-    <h4>Aprendizaje</h4>
-    <h6>Textos</h6>
-
-    <a href="img/libro1.jpeg" data-fancybox="gallery">
-      <img src="img/libro11.jpeg" width="200" height="150">
-    </a>
-
-    <a href="img/libro2.jpeg" data-fancybox="gallery">
-      <img src="img/libro12.jpeg" width="200" height="150">
-    </a>
-
-    <a href="img/libro3.jpeg" data-fancybox="gallery">
-      <img src="img/libro13.jpeg" width="200" height="150">
-    </a>
-
-    <br><br>
-
-    <a href="img/libro4.jpeg" data-fancybox="gallery">
-      <img src="img/libro14.jpeg" width="200" height="150">
-    </a>
-
-    <a href="img/libro5.jpeg" data-fancybox="gallery">
-      <img src="img/libro15.jpeg" width="200" height="150">
-    </a>
-
-    <a href="img/libro6.jpeg" data-fancybox="gallery">
-      <img src="img/libro16.jpeg" width="200" height="150">
-    </a>
-  </section>
-
-  <!-- VIDEOS -->
-  <section id="video" class="row">
-    <video class="col-12 col-md-6" controls src="video/video1.mp4"></video>
-    <video class="col-12 col-md-6" controls src="video/video2.mp4"></video>
-    <video class="col-12 col-md-6" controls src="video/video3.mp4"></video>
-    <video class="col-12 col-md-6" controls src="video/video4.mp4"></video>
-  </section>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="mt-5">
+      <footer class="mt-5">
   <div class="container">
+  
+  <div class="info">
+    <p><strong>Edwin Romero</strong></p>
+    <p>+57 3168215648</p>
+    <p>compensar.edu.co</p>
+  </div>
 
-    <div class="info">
-      <p><strong>Edwin Romero</strong></p>
-      <p>+57 3168215648</p>
-      <p>compensar.edu.co</p>
+  <div class="content">
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63628.009508958836!2d-74.14493663046872!3d4.638522715450177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9983c4bef867%3A0xd211fabe829e3ea5!2sFundaci%C3%B3n%20Universitaria%20Panamericana!5e0!3m2!1sen!2sco!4v1775709111785!5m2!1sen!2sco" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    <h2 class="titulo">Comunicación Social</h2>
+  </div>
+
+</div>
+
     </div>
-
-    <div class="content">
-      <iframe 
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63628.009508958836!2d-74.14493663046872!3d4.638522715450177!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f9983c4bef867%3A0xd211fabe829e3ea5!2sFundaci%C3%B3n%20Universitaria%20Panamericana!5e0!3m2!1sen!2sco!4v1775709111785!5m2!1sen!2sco"
-        width="100%" 
-        height="300" 
-        style="border:0;" 
-        loading="lazy">
-      </iframe>
-
-      <h2 class="titulo">Comunicación Social</h2>
-    </div>
-
   </div>
 </footer>
-
-<!-- SCRIPTS -->
-<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
-
-<script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
-
-<script>
-  Fancybox.bind("[data-fancybox]", {});
-</script>
-
+      <script src="bootstrap.min.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@6.1/dist/fancybox/fancybox.umd.js"></script>
+    <script>
+      Fancybox.bind("[data-fancybox]", {
+        // Your custom options
+      });
+    </script>
 </body>
 </html>
