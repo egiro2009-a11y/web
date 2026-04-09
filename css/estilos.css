@@ -1,0 +1,67 @@
+body{
+	background-color: black;
+}
+.img-cube{
+	display: block;
+	width: 140px;
+	height: 140px;
+	overflow: hidden;
+	border: 9px solid rgba(241, 241, 241);
+	margin: 0 auto;
+}
+
+#imagen{
+	width: 100%;
+	height: 100vh;
+	background: url("../img/img.jpg");
+	background-size: cover;
+	color: #00BFFF;
+	font-size: 22px;
+	text-align: center;
+	font-family: 'Montserrat', cursive;
+	padding: 10%;
+}
+
+.navbar{
+	background-color: black !important;
+}
+
+.nav-link{
+	color: #00BFFF !important;
+	font-family: 'Montserrat', cursive;
+	font-size: 20px;
+}
+
+.press{
+	text-align: center;
+	font-family: 'Roboto', 'Open Sans', sans-serif;
+	color: white;
+	padding: 5%;
+	font-size: 15px;
+}
+
+.trabajos{
+	text-align: center;
+	font-family: 'Roboto', 'Open Sans', sans-serif;
+	color: white;
+	padding-left: 25%;
+	padding-right: 25%;
+	font-size: 15px;
+}
+
+#video{
+	padding: 3%;
+}
+
+footer{
+	background-color: white;
+	padding: 3%;
+	text-align: center;
+}
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 40px;
+}
